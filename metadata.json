@@ -1,0 +1,8 @@
+{
+  "name": "GNB Vidéo",
+  "description": "A responsive web application designed to replicate the user interface of a popular video-sharing platform, featuring a vertical video feed, user profiles, and navigation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
